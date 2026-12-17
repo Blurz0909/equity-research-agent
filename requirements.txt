@@ -1,0 +1,9 @@
+yfinance
+pandas
+matplotlib
+reportlab
+ollama
+requests
+beautifulsoup4
+streamlit
+anthropic
