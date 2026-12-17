@@ -1,5 +1,5 @@
 # AI Equity Research Agent
-**Live demo:** [your-app-link.streamlit.app](Demonstration Video.mp4)
+<a href="Demonstration%20Video.mp4" target="_blank">Watch Demonstration</a>
 
 A Python tool that generates an early-stage equity research report for a tech stock. Type a ticker and get a peer comparison, valuation, risk profile, and an AI-written analysis grounded in the company's latest SEC 10-K filing.
 
