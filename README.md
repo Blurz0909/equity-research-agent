@@ -1,4 +1,5 @@
 # AI Equity Research Agent
+**Live demo:** [your-app-link.streamlit.app](https://your-app-link.streamlit.app)
 
 A Python tool that generates an early-stage equity research report for a tech stock. Type a ticker and get a peer comparison, valuation, risk profile, and an AI-written analysis grounded in the company's latest SEC 10-K filing.
 
@@ -19,12 +20,12 @@ Ticker -> Yahoo Finance data -> metrics and peer comparison -> risk analysis -> 
 
 ## Run it yourself
 1. Install Python 3.13 or newer
-2. Install [Ollama](https://ollama.com) and run `ollama pull llama3.2`
-3. Install dependencies: `python -m pip install -r requirements.txt`
-4. In `sec_filings.py`, put your own name and email in the `User-Agent` line (the SEC requires this)
+2. Install dependencies: `python -m pip install -r requirements.txt`
+3. Set your name and email as the `SEC_USER_AGENT` environment variable (the SEC requires it)
+4. Choose an AI model:
+   - **Local and free:** install [Ollama](https://ollama.com) and run `ollama pull llama3.2`
+   - **Cloud:** set an `ANTHROPIC_API_KEY` environment variable and the app uses Claude instead
 5. Start the app: `python -m streamlit run app.py`
-
-A sample output is in `sample_report_NVDA.pdf`.
 
 ## Limitations
 - Data comes from Yahoo Finance, which can be incomplete or wrong. Some metrics may show N/A.
