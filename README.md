@@ -3,7 +3,7 @@
 
 A Python tool that generates an early-stage equity research report for a tech stock. Type a ticker and get a peer comparison, valuation, risk profile, and an AI-written analysis grounded in the company's latest SEC 10-K filing.
 
-![App screenshot](screenshots/app.png)
+<a href="sample_report_NVDA.pdf" target="_blank">View</a>
 
 ## What it does
 - Pulls financials and prices from Yahoo Finance
